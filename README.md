@@ -4,8 +4,6 @@
 
 Je termine présentement une **AEC en Développement de logiciels — Sécurité des applications mobiles, web et de bureau** au **Collège de Maisonneuve**.
 
-Je suis à la recherche d'un **stage en développement logiciel pour l'hiver 2027**, idéalement à **Québec ou à distance**.
-
 J'aime surtout travailler sur des projets concrets et comprendre comment les différentes parties d'une application fonctionnent ensemble : backend, base de données, interface, communication réseau et déploiement.
 
 ---
